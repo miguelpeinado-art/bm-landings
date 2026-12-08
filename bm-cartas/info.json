@@ -1,0 +1,9 @@
+{
+  "version": "1.2.1",
+  "package": "https://raw.githubusercontent.com/miguelpeinado-art/bm-landings/main/bm-cartas/bm-cartas-1.2.1.zip",
+  "sha256": "1cacbb7e2ec7b6df50e93fa3a43220c0e66b09120266d5844e78cc697684eac5",
+  "requires_php": "7.4",
+  "tested": "7.1",
+  "notas": "Cartas · web: arreglado «el enlace del botón ya no es el esperado» al publicar (plugin BM Cartas 1.2.1, se actualiza solo al preparar).",
+  "publicado": "2026-12-08T19:08:48.135Z"
+}

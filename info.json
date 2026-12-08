@@ -1,0 +1,9 @@
+{
+  "version": "1.5.0",
+  "package": "https://raw.githubusercontent.com/miguelpeinado-art/bm-landings/main/bm-landings-1.5.0.zip",
+  "sha256": "9546103b9406ecf7cf3c8725483b1ba29e35b8452737c870a922cc1d3e8c8984",
+  "requires_php": "7.4",
+  "tested": "7.2",
+  "notas": "Cartas · web: arreglos de la primera prueba (precios iguales que salían como cambio, OK del cliente que se conserva al regenerar sin cambios para tener los PDF de la web, avisos más claros).",
+  "publicado": "2026-12-08T08:39:28.785Z"
+}
